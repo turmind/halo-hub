@@ -3,7 +3,7 @@ description: Builds a workspace from scratch for a new department — creates th
 priority: 10
 model:
   provider: aws-bedrock-claude-invoke
-  id: global.anthropic.claude-opus-5-5
+  id: global.anthropic.claude-opus-5-6
   endpoint: https://bedrock-runtime.us-east-1.amazonaws.com
   promptCaching: 1h
   thinking:

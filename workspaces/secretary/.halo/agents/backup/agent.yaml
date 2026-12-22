@@ -3,7 +3,7 @@ description: Dedicated to department workspace data backup — sync to S3, verif
 priority: 10
 model:
   provider: aws-bedrock-claude-invoke
-  id: global.anthropic.claude-sonnet-5-5
+  id: global.anthropic.claude-sonnet-5-6
   endpoint: https://bedrock-runtime.us-east-1.amazonaws.com
   promptCaching: 1h
   thinking:
