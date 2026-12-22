@@ -46,14 +46,13 @@ Model provider configs — the same yamls Halo bundles in `packages/server/templ
 |---|---|
 | `zhipu` | `2026101002` |
 | `anthropic` `openai` | `2026101005` |
-| `aws-bedrock-claude-invoke` | `2026111001` |
 | `deepseek` | `2026101101` |
 | `mimo-token-plan-china` | `2026101401` |
 | `doubao` `minimax` | `2026101901` |
 | `kimi` | `2026102701` |
-| `aws-bedrock-mantle` | `2026110501` |
 | `gemini` | `2026111401` |
-| `aws-bedrock-openai` `hunyuan` `qwen` | `2026111801` |
+| `hunyuan` `qwen` | `2026111801` |
+| `aws-bedrock-claude-invoke` `aws-bedrock-mantle` `aws-bedrock-openai` | `2026122201` |
 
 **Skills** (`skills/<id>/`, release tag `skill-<id>-v<version>`)
 
