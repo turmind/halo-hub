@@ -52,7 +52,8 @@ Model provider configs — the same yamls Halo bundles in `packages/server/templ
 | `kimi` | `2026102701` |
 | `gemini` | `2026111401` |
 | `hunyuan` `qwen` | `2026111801` |
-| `aws-bedrock-claude-invoke` `aws-bedrock-mantle` `aws-bedrock-openai` | `2026122201` |
+| `aws-bedrock-mantle` `aws-bedrock-openai` | `2026122201` |
+| `aws-bedrock-claude-invoke` | `2026122202` |
 
 **Skills** (`skills/<id>/`, release tag `skill-<id>-v<version>`)
 
